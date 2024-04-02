@@ -8,7 +8,7 @@
     <definition extID="mcuxpresso"/>
     <definition extID="core0_MIMXRT1052xxxxB"/>
   </externalDefinitions>
-  <ksdk id="MCUXpressoSDK2150_middleware_nxp_voiceseeker_no_aec_MIMXRT1052_manifest_v3_14" name="MCUXpressoSDK2150_middleware_nxp_voiceseeker_no_aec_MIMXRT1052_manifest_v3_14" version="2.15.0" revision="2.15.0"/>
+  <ksdk id="MCUXpressoSDK215100_middleware_nxp_voiceseeker_no_aec_MIMXRT1052_manifest_v3_14" name="MCUXpressoSDK215100_middleware_nxp_voiceseeker_no_aec_MIMXRT1052_manifest_v3_14" version="2.15.100" revision="2.15.100"/>
   <components>
     <component id="middleware.voice_seeker.cm7.MIMXRT1052" name="voice_seeker" brief="Voice seeker library for Cortex M7" version="0.6.8" full_name="middleware voice_seeker cm7" category="Voice/Voice Control AFE" user_visible="true" type="middleware" package_base_path=".././ARM_CortexM7" project_base_path="voice_seeker">
       <dependencies>
