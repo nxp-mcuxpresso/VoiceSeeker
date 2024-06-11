@@ -8,9 +8,9 @@
     <definition extID="mcuxpresso"/>
     <definition extID="core0_MIMXRT1052xxxxB"/>
   </externalDefinitions>
-  <ksdk id="MCUXpressoSDK2150_middleware_nxp_voiceseeker_no_aec_MIMXRT1052_manifest_v3_14" name="MCUXpressoSDK2150_middleware_nxp_voiceseeker_no_aec_MIMXRT1052_manifest_v3_14" version="2.15.0" revision="2.15.0"/>
+  <ksdk id="MCUXpressoSDK216000_middleware_nxp_voiceseeker_no_aec_MIMXRT1052_manifest_v3_14" name="MCUXpressoSDK216000_middleware_nxp_voiceseeker_no_aec_MIMXRT1052_manifest_v3_14" version="2.16.000" revision="2.16.000"/>
   <components>
-    <component id="middleware.voice_seeker.cm7.MIMXRT1052" name="voice_seeker" brief="Voice seeker library for Cortex M7" version="0.6.8" full_name="middleware voice_seeker cm7" category="Voice/Voice Control AFE" user_visible="true" type="middleware" package_base_path=".././ARM_CortexM7" project_base_path="voice_seeker">
+    <component id="middleware.voice_seeker.cm7.MIMXRT1052" name="voice_seeker" brief="Voice seeker library for Cortex M7" version="0.6.9" full_name="middleware voice_seeker cm7" category="Voice/Voice Control AFE" user_visible="true" type="middleware" package_base_path=".././ARM_CortexM7" project_base_path="voice_seeker">
       <dependencies>
         <all>
           <component_dependency value="middleware.voice_seeker.rdsp_utilities_public.cm7.MIMXRT1052"/>
@@ -28,7 +28,7 @@
       </source>
       <source exclude="true" relative_path="./" type="doc">
         <files mask="LICENSE.txt" hidden="true"/>
-        <files mask="SCR-ARM_CortexM7-v0.6.8.txt" hidden="true"/>
+        <files mask="SCR-ARM_CortexM7-v0.6.9.txt" hidden="true"/>
       </source>
       <source toolchain="armgcc" relative_path="./" type="workspace">
         <files mask="middleware_voice_seeker_cm7.cmake" hidden="true"/>
@@ -37,7 +37,7 @@
         <include_path relative_path="../include" project_relative_path="include" toolchain="armgcc mcuxpresso" type="c_include"/>
       </include_paths>
     </component>
-    <component id="middleware.voice_seeker.rdsp_utilities_public.cm7.MIMXRT1052" name="voice_seeker memory utils" brief="Voice seeker memory utilities for Cortex M7" version="0.6.8" full_name="middleware voice_seeker memory utils cm7" category="Voice/Voice Control AFE" user_visible="true" type="middleware" package_base_path=".././ARM_CortexM7/rdsp_utilities_public" project_base_path="voice_seeker/ARM_CortexM7/rdsp_utilities_public">
+    <component id="middleware.voice_seeker.rdsp_utilities_public.cm7.MIMXRT1052" name="voice_seeker memory utils" brief="Voice seeker memory utilities for Cortex M7" version="0.6.9" full_name="middleware voice_seeker memory utils cm7" category="Voice/Voice Control AFE" user_visible="true" type="middleware" package_base_path=".././ARM_CortexM7/rdsp_utilities_public" project_base_path="voice_seeker/ARM_CortexM7/rdsp_utilities_public">
       <dependencies>
         <all>
           <board_dependency value="evkbimxrt1050"/>
