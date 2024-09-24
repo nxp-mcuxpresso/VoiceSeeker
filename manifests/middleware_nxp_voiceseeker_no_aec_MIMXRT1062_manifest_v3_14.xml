@@ -2,7 +2,6 @@
 <ksdk:manifest xmlns:ksdk="http://nxp.com/ksdk/2.0/ksdk_manifest_v3.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="SDK_2.x_middleware_nxp_voiceseeker_no_aec_MIMXRT1062_manifest_v3_14" name="VoiceSeeker (no AEC)" brief="VoiceSeeker is a multi-microphone voice control audio front-end signal processing solution. VoiceSeeker is not featuring acoustic echo cancellation (AEC)." format_version="3.14" api_version="2.0.0" xsi:schemaLocation="http://nxp.com/ksdk/2.0/ksdk_manifest_v3.0.xsd http://nxp.com/mcuxpresso/sdk/sdk_manifest_v3.14.xsd">
 
   <externalDefinitions>
-    <definition extID="evkmimxrt1060"/>
     <definition extID="evkbmimxrt1060"/>
     <definition extID="evkcmimxrt1060"/>
     <definition extID="MIMXRT1062xxxxA"/>
@@ -12,13 +11,12 @@
     <definition extID="core0_MIMXRT1062xxxxA"/>
     <definition extID="core0_MIMXRT1062xxxxB"/>
   </externalDefinitions>
-  <ksdk id="MCUXpressoSDK216000_middleware_nxp_voiceseeker_no_aec_MIMXRT1062_manifest_v3_14" name="MCUXpressoSDK216000_middleware_nxp_voiceseeker_no_aec_MIMXRT1062_manifest_v3_14" version="2.16.000" revision="2.16.000"/>
+  <ksdk id="MCUXpressoSDK216100_middleware_nxp_voiceseeker_no_aec_MIMXRT1062_manifest_v3_14" name="MCUXpressoSDK216100_middleware_nxp_voiceseeker_no_aec_MIMXRT1062_manifest_v3_14" version="2.16.100" revision="2.16.100"/>
   <components>
     <component id="middleware.voice_seeker.cm7.MIMXRT1062" name="voice_seeker" brief="Voice seeker library for Cortex M7" version="0.6.9" full_name="middleware voice_seeker cm7" category="Voice/Voice Control AFE" user_visible="true" type="middleware" package_base_path=".././ARM_CortexM7" project_base_path="voice_seeker">
       <dependencies>
         <all>
           <any_of>
-            <board_dependency value="evkmimxrt1060"/>
             <board_dependency value="evkbmimxrt1060"/>
             <board_dependency value="evkcmimxrt1060"/>
           </any_of>
@@ -56,7 +54,6 @@
             <device_core_dependency value="core0_MIMXRT1062xxxxB"/>
           </any_of>
           <any_of>
-            <board_dependency value="evkmimxrt1060"/>
             <board_dependency value="evkbmimxrt1060"/>
             <board_dependency value="evkcmimxrt1060"/>
           </any_of>

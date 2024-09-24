@@ -8,7 +8,7 @@
     <definition extID="mcuxpresso"/>
     <definition extID="cm33_RW612"/>
   </externalDefinitions>
-  <ksdk id="MCUXpressoSDK216000_middleware_nxp_voiceseeker_no_aec_RW612_manifest_v3_14" name="MCUXpressoSDK216000_middleware_nxp_voiceseeker_no_aec_RW612_manifest_v3_14" version="2.16.000" revision="2.16.000"/>
+  <ksdk id="MCUXpressoSDK216100_middleware_nxp_voiceseeker_no_aec_RW612_manifest_v3_14" name="MCUXpressoSDK216100_middleware_nxp_voiceseeker_no_aec_RW612_manifest_v3_14" version="2.16.100" revision="2.16.100"/>
   <components>
     <component id="middleware.voice_seeker.cm33_nodsp.RW612" name="voice_seeker" brief="Voice seeker library for Cortex M33 without DSP" version="0.6.9" full_name="middleware voice_seeker cm33 noDSP" category="Voice/Voice Control AFE" user_visible="true" type="middleware" package_base_path=".././ARM_CortexM33_noDSP" project_base_path="voice_seeker">
       <dependencies>
