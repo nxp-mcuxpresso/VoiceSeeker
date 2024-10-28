@@ -1,0 +1,83 @@
+
+menuconfig MCUX_PRJSEG_middleware.audio_voice.components.voice_seeker
+    bool "VoiceSeeker"
+    default n
+    help
+        This option will enable VoiceSeeker middleware component
+
+if MCUX_PRJSEG_middleware.audio_voice.components.voice_seeker
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.cm4
+        bool "VoiceSeeker for cm4"
+        default y
+        select MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm4
+        depends on MCUX_HW_BOARD_evkmimx8mm
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.cm7
+        bool "VoiceSeeker for cm7"
+        default y
+        select MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm7
+        depends on MCUX_HW_BOARD_evkmimxrt1040 || MCUX_HW_BOARD_evkbimxrt1050 || MCUX_HW_BOARD_evkmimxrt1060 || MCUX_HW_BOARD_evkmimxrt1064 || MCUX_HW_BOARD_evkbmimxrt1060 || MCUX_HW_BOARD_evkcmimxrt1060 || MCUX_HW_BOARD_evkmimxrt1160 || MCUX_HW_BOARD_evkmimxrt1170 || MCUX_HW_BOARD_evkbmimxrt1170 || MCUX_HW_BOARD_evkmimx8mp
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.cm7_iMX95
+        bool "VoiceSeeker for cm7_iMX95"
+        default y
+        select MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm7_iMX95
+        depends on MCUX_HW_BOARD_imx95lpd5evk19 || MCUX_HW_BOARD_imx95lp4xevk15
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.cm33
+        bool "VoiceSeeker for cm33"
+        default y
+        select MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm33
+        depends on MCUX_HW_BOARD_mcimx93autoevk || MCUX_HW_BOARD_mcimx93evk || MCUX_HW_BOARD_mcimx93qsb
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.cm33_nodsp
+        bool "VoiceSeeker for cm33_nodsp"
+        default y
+        select MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm33_noDSP
+        depends on MCUX_HW_BOARD_rdrw612bga || MCUX_HW_BOARD_rdrw612qfn
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.hifi4
+        bool "VoiceSeeker for hifi4"
+        default y
+        select MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.hifi4
+        depends on MCUX_HW_BOARD_evkmimxrt685 || MCUX_HW_BOARD_mimxrt685audevk
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.fusionf1
+        bool "VoiceSeeker for fusionf1"
+        default y
+        select MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.fusionf1
+        depends on MCUX_HW_BOARD_evkmimxrt595
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm4
+        bool "Rdsp_utilities_public for cm4"
+        depends on MCUX_HW_CORE_CM4 || MCUX_HW_CORE_CM4F
+        depends on MCUX_HW_BOARD_evkmimx8mm
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm7
+        bool "Rdsp_utilities_public for cm7"
+        depends on MCUX_HW_CORE_CM7 || MCUX_HW_CORE_CM7F || MCUX_HW_BOARD_evkmimxrt1040 || MCUX_HW_BOARD_evkbimxrt1050 || MCUX_HW_BOARD_evkmimxrt1060 || MCUX_HW_BOARD_evkmimxrt1064 || MCUX_HW_BOARD_evkbmimxrt1060 || MCUX_HW_BOARD_evkcmimxrt1060 || MCUX_HW_BOARD_evkmimxrt1160 || MCUX_HW_BOARD_evkmimxrt1170 || MCUX_HW_BOARD_evkbmimxrt1170 || MCUX_HW_BOARD_evkmimx8mp
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm7_iMX95
+        bool "Rdsp_utilities_public for cm7_iMX95"
+        depends on MCUX_HW_CORE_CM7 || MCUX_HW_CORE_CM7F
+        depends on MCUX_HW_BOARD_imx95lpd5evk19 || MCUX_HW_BOARD_imx95lp4xevk15
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm33
+        bool "Rdsp_utilities_public for cm33"
+        depends on MCUX_HW_CORE_CM33 || MCUX_HW_CORE_CM33F || MCUX_HW_BOARD_mcimx93autoevk || MCUX_HW_BOARD_mcimx93evk || MCUX_HW_BOARD_mcimx93qsb
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm33_noDSP
+        bool "Rdsp_utilities_public for cm33_noDSP"
+        depends on MCUX_HW_CORE_CM33 || MCUX_HW_CORE_CM33F || MCUX_HW_BOARD_rdrw612bga || MCUX_HW_BOARD_rdrw612qfn
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.hifi4
+        bool "Rdsp_utilities_public for hifi4"
+        depends on MCUX_HW_BOARD_evkmimxrt685 || MCUX_HW_BOARD_mimxrt685audevk
+        depends on MCUX_HW_CORE_DSP && MCUX_HW_CORE_ID_HIFI4
+
+    config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.fusionf1
+        bool "Rdsp_utilities_public for fusionf1"
+        depends on MCUX_HW_CORE_DSP && MCUX_HW_CORE_ID_FUSIONF1 && MCUX_HW_BOARD_evkmimxrt595
+
+endif

@@ -2,9 +2,113 @@
 
 Changelog for libVoiceSeekerLight.
 
+## [0.7.0] - 2024-04-16
+
+### Fixed
+- DOA init
+### Added
+- Support of i.MX95_CM7
+
+## [0.6.12] - 2024-04-15
+
+### Added
+- Support of i.MX95_CM7
+
+## [0.6.11] - 2024-01-31
+
+### Added
+- Added algorithm to choose optimal mic pairs for DOA.
+
+## [0.6.10] - 2023-01-17
+
+### Changed
+- Port latest DOA code from Conversa.
+- Increase maximum number of mics from 4 to 8 for _WIN32 and __ARM_NEON builds.
+
+## [0.6.9] - 2023-12-07
+
+### Added
+- `VoiceSeekerLight_TriggerFound` returns `TRIGGER_START_OVERFLOW` if `Atrigger_start_offset_samples` is longer than the buffer length minus the noise pre-roll window.
+
+### Changed
+- Limit noise pre-roll window to 0.5 s by default.
+- Increase number of eigenvector iterations to improve beamformer convergence.
+- Shorten default time constant for beamformer noise estimate.
+- Increase maximum number of mics from 4 to 6 for RT600 build.
+
+## [0.6.8] - 2023-08-21
+
+### Added
+- Add license check for i.MX 8QXP and i.MX 8ULP on Cortex A35.
+- Add license check for i.MX 91, 93, 94, 95, & 97 on Cortex A55.
+
+### Fixed
+- Use `RDSP_PLUGIN_SCRATCH_MALLOC_ALIGN` to ensure proper memory alignment.
+
+## [0.6.7] - 2023-04-26
+
+### Fixed
+- Fixed license check for Cortex A builds.
+- SRC memory usage is now thread safe.
+
+## [0.6.6] - 2023-03-09
+
+### Added
+- Added license check for `Device_RW610_CM33_NO_DSP`.
+
+### Fixed
+- Fixed AEC output selector for `_ARM_NEON`.
+- Fixed license check for `Device_IMX8ULP_CM33`.
+
+## [0.6.5] - 2023-01-26
+
+### Changed
+- Improve postbuild.
+- Rename library build output to `libvoiceseeker`.
+
+### Fixed
+- Fix corrupted MSVC Linux build project.
+
+## [0.6.4] - 2023-01-24
+
+### Changed
+- Update `rdsp_utilities` and `rdsp_utilities_public` submodules.
+
+### Fixed
+- Fix maximum number of reference channel analysis filterbanks.
+
+## [0.6.3] - 2023-01-11
+
+### Added
+- Print error messages if num_mics or num_spks are not configured correctly.
+
+### Changed
+- Increased max_num_spks to 32 for `_WIN32` and `_ARM_NEON` builds.
+- Disable trial timeout for no AEC builds.
+
+### Fixed
+- Ensure scratch memory for AFB & SFB is 16 byte aligned when using PFFFT.
+- Skip allocation of PFFFT and FFTW plans during `VoiceSeekerLight_GetRequiredHeapMemoryBytes` call.
+
+## [0.6.2] - 2022-12-07
+
+### Changed
+- Use PFFFT library instead of FFTW for `_WIN32` filterbank.
+
+## [0.6.1] - 2022-11-08
+
+### Changed
+- Changed ARM Neon zip and unzip instrinsics to ones supported by 32bit ARM NEON cores
+
+### Added
+- Support for Cortex_A7
+
 ## [0.6.0] - 2022-09-07
 
 ### Changed
+- Use common `rdsp_utilities` repo.
+
+### Added
 - Device selection enum. Platform used now needs to be set by using "RDSP_DeviceId_en" 
 
 ## [0.5.2] - 2022-08-17
@@ -18,7 +122,7 @@ Changelog for libVoiceSeekerLight.
 ## [0.5.1] - 2022-08-05
 
 ### Changed
-- Use common [`rdsp_utilities_public`].
+- Use common `rdsp_utilities_public` repo.
 
 ## [0.5.0] - 2022-08-03
 
@@ -29,11 +133,12 @@ Changelog for libVoiceSeekerLight.
 
 ### Added
 - Optimize AEC for `__ARM_NEON`.
+- Add `RDSP_VOICESEEKERLIGHT_LIB_FB_USES_MODULATION` define, allowing filterbank modulation sequence to be disabled. Currently, only supported for `_WIN32` and `__ARM_NEON`.
 
 ## [0.4.0] - 2022-07-14
 
 ### Added
-- Add `VoiceSeekerLight_GetLibVersion()`.
+- Add `VoiceSeekerLight_GetLibVersion()` to public API.
 
 ### Changed
 - Beamforming improvements.
@@ -59,6 +164,7 @@ Changelog for libVoiceSeekerLight.
 ## [0.3.2] - 2022-05-10
 
 ### Changed
+- Hash internal function names.
 - Increase mic gain.
 
 ### Fixed
@@ -224,7 +330,9 @@ Changelog for libVoiceSeekerLight.
 ## [0.1.0] - 2021-06-01
 
 ### Added
-- Add option to use a predetermined look vector.
+- Add option to write individual payloads to wav files.
+- Add `--pre-lv-bin` command line option for loading a predetermined look vector.
 
 ### Fixed
+- Fix incorrect usage of VoiceSpot thresholding.
 - Fix issue with wrap around in circular lookback buffer.

@@ -1,0 +1,42 @@
+File TA_warnings.txt already exists. It will be overwritten.
+Log file TA_warnings.txt opened for writing.
+File TA_lists.txt already exists. It will be overwritten.
+Log file TA_lists.txt opened for writing.
+File TA_licenses.txt already exists. It will be overwritten.
+Log file TA_licenses.txt opened for writing.
+File TA_copyright_holders.txt already exists. It will be overwritten.
+Log file TA_copyright_holders.txt opened for writing.
+Log file copyrighter-20231113-143548.log opened for writing.
+When no header is found, a header will be added. When an invalid header is found, with copyright held by NXP, the header will be corrected.
+Confirm you want to use the replacement option by typing CORRECT and pressing enter:
+.\_correct_replacement_argument|The replacement option has been revoked. Files will NOT be written to.
+copyrighter v2022.11.17. Starting execution.
+ - files_and_folders = ['C:/Projects/voiceseeker_release']
+ - extract_compressed = TA
+ - output = {'TA_warnings.txt': ['WARNING', 'ERROR'], 'TA_lists.txt': ['LISTS', 'SUMMARIES'], 'TA_licenses.txt': ['LICENSE'], 'TA_copyright_holders.txt': ['COPYRIGHT_HOLDER'], 'stdout': ['FULL'], 'new': ['FULL']}
+ - source_control = none
+--------------------------------------------------------------------------------
+To check the history of files, no version control system is used.
+Using get_all to find files to check.
+Checking all files
+--------------------------------------------------------------------------------
+Binary: 44 files.
+--------------------------------------------------------------------------------
+Generated: 3
+Generated: C:\Projects\voiceseeker_release\TA\copyrighter-20230412-133701.log
+Generated: C:\Projects\voiceseeker_release\TA\copyrighter-20230508-143129.log
+Generated: C:\Projects\voiceseeker_release\TA\copyrighter-20221021-134105.log
+--------------------------------------------------------------------------------
+2 different licences detected.
+external unknown: 79 files.
+NXP proprietary: 122 files.
+--------------------------------------------------------------------------------
+2 different copyright holders detected.
+none: 79 files.
+NXP: 122 files.
+--------------------------------------------------------------------------------
+122 files checked.
+NXP copyright: 122 files.
+External copyright: 0 files.
+0 warnings found.
+Script ran for 7 seconds.
