@@ -56,20 +56,19 @@ if MCUX_PRJSEG_middleware.audio_voice.components.voice_seeker
 
     config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm7
         bool "Rdsp_utilities_public for cm7"
-        depends on MCUX_HW_CORE_CM7 || MCUX_HW_CORE_CM7F || MCUX_HW_BOARD_evkmimxrt1040 || MCUX_HW_BOARD_evkbimxrt1050 || MCUX_HW_BOARD_evkmimxrt1060 || MCUX_HW_BOARD_evkmimxrt1064 || MCUX_HW_BOARD_evkbmimxrt1060 || MCUX_HW_BOARD_evkcmimxrt1060 || MCUX_HW_BOARD_evkmimxrt1160 || MCUX_HW_BOARD_evkmimxrt1170 || MCUX_HW_BOARD_evkbmimxrt1170 || MCUX_HW_BOARD_evkmimx8mp
+        depends on MCUX_HW_BOARD_evkmimxrt1040 || MCUX_HW_BOARD_evkbimxrt1050 || MCUX_HW_BOARD_evkmimxrt1060 || MCUX_HW_BOARD_evkmimxrt1064 || MCUX_HW_BOARD_evkbmimxrt1060 || MCUX_HW_BOARD_evkcmimxrt1060 || MCUX_HW_BOARD_evkmimxrt1160 || MCUX_HW_BOARD_evkmimxrt1170 || MCUX_HW_BOARD_evkbmimxrt1170 || MCUX_HW_BOARD_evkmimx8mp
 
     config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm7_iMX95
         bool "Rdsp_utilities_public for cm7_iMX95"
-        depends on MCUX_HW_CORE_CM7 || MCUX_HW_CORE_CM7F
         depends on MCUX_HW_BOARD_imx95lpd5evk19 || MCUX_HW_BOARD_imx95lp4xevk15
 
     config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm33
         bool "Rdsp_utilities_public for cm33"
-        depends on MCUX_HW_CORE_CM33 || MCUX_HW_CORE_CM33F || MCUX_HW_BOARD_mcimx93autoevk || MCUX_HW_BOARD_mcimx93evk || MCUX_HW_BOARD_mcimx93qsb
+        depends on MCUX_HW_BOARD_mcimx93autoevk || MCUX_HW_BOARD_mcimx93evk || MCUX_HW_BOARD_mcimx93qsb
 
     config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.cm33_noDSP
         bool "Rdsp_utilities_public for cm33_noDSP"
-        depends on MCUX_HW_CORE_CM33 || MCUX_HW_CORE_CM33F || MCUX_HW_BOARD_rdrw612bga || MCUX_HW_BOARD_rdrw612qfn
+        depends on MCUX_HW_BOARD_rdrw612bga || MCUX_HW_BOARD_rdrw612qfn
 
     config MCUX_COMPONENT_middleware.audio_voice.components.voice_seeker.rdsp_utilities_public.hifi4
         bool "Rdsp_utilities_public for hifi4"
